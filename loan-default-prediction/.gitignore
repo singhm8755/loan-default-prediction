@@ -1,0 +1,23 @@
+# Data files (too large)
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spark
+metastore_db/
+*.log
